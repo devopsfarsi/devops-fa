@@ -1,0 +1,7 @@
+- name: Harden servers
+  hosts: infra_hosts
+  become: true
+
+  roles:
+    - ssh_hardening
+    - iptables

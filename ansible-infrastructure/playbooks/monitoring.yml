@@ -1,0 +1,6 @@
+- name: Install node exporter
+  hosts: infra_hosts
+  become: true
+
+  roles:
+    - node_exporter

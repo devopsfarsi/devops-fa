@@ -1,0 +1,6 @@
+- name: Bootstrap servers
+  hosts: infra_hosts
+  become: true
+
+  roles:
+    - common
